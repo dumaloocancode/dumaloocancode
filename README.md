@@ -1,8 +1,8 @@
 ## Hi there 👋
 
 # 💫 About Me:
-- 🌱 I'm diving deep into systems research
-- 👯 I’m looking to collaborate on Distributed Systems
+- 🌱 I'm diving deep into Systems Research
+- 👯 I’m looking to collaborate on Distributed Systems and Scalable Infrastructure to deepen my knowledge and understanding!
 - 🤔 I’m looking for help with research opportunities in Systems
 - ⚡ Fun fact: A group of owls is called a parliament! 
 
