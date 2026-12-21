@@ -10,7 +10,7 @@
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:01psdwivedii@gmail.com) 
 <!-- [![Website](https://shields.io)](https://dumloocancode.github.io) -->
-[![Portfolio](img.shields.io/badge/Website-2563EB?logo=gnubash&logoColor=white)](https://dumloocancode.github.io)
+[![Portfolio](img.shields.io/badge/Website-2563EB?logo=gnubash&logoColor=white)](https://dumaloocancode.github.io)
 
 
 # 💻 Tech Stack:
