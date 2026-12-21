@@ -10,7 +10,9 @@
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:01psdwivedii@gmail.com) 
 <!-- [![Website](https://shields.io)](https://dumloocancode.github.io) -->
-[![portfolio](https://img.shields.io/badge/Website-0A0A0A?logo=devdotto&logoColor=white))](https://dumaloocancode.github.io)
+<!-- [![portfolio](https://img.shields.io/badge/Website-0A0A0A?logo=devdotto&logoColor=white))](https://dumaloocancode.github.io) -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxsaW5lIHgxPSIyIiB5MT0iMTIiIHgyPSIyMiIgeTI9IjEyIi8+PHBhdGggZD0iTTEyIDJhMTUuMyAxNS4zIDAgMCAxIDQgMTAgMTUuMyAxNS4zIDAgMCAxLTQgMTAgMTUuMyAxNS4zIDAgMCAxLTQtMTAgMTUuMyAxNS4zIDAgMCAxIDQtMTB6Ii8+PC9zdmc+)](https://dumaloocancode.github.io)
+
 
 
 # 💻 Tech Stack:
